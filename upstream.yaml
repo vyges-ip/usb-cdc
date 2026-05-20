@@ -1,0 +1,34 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "standalone"
+  repo: https://github.com/ulixxe/usb_cdc
+  branch: main
+  commit: 6798bf42d43be81368d4e5e2c26b262b41e9fb6a
+  extracted_at: "2026-05-20T01:59:00Z"
+import:
+  rtl:
+    - path: "usb_cdc"
+      map_to: "rtl"
+  examples:
+    - path: "examples"
+      map_to: "examples"
+  license:
+    - path: "LICENSE"
+  readme:
+    - path: "README.md"
+  assets:
+    - path: "readme_files"
+      map_to: "readme_files"
+exclude:
+  - ".git"
+  - ".github"
+license:
+  spdx: MIT
+  file: LICENSE
+metadata_locked: false
+notes: |
+  Upstream is active (last commit 2024-03-10), 189 stars on GitHub.
+  Pure-RTL repo with FPGA examples (Fomu, TinyFPGA-BX). No ASIC
+  hardening upstream. A Vyges-original TL-UL/Wishbone wrapper IP
+  (vyges-usb-cdc-tlul or similar) is a planned follow-up to plug
+  this core into Caravel SoC bus fabrics.
